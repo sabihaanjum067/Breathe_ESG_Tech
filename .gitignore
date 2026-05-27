@@ -1,0 +1,34 @@
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+Scripts/
+Include/
+Lib/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django local database & static
+backend/db.sqlite3
+backend/staticfiles/
+staticfiles/
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Production builds
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
