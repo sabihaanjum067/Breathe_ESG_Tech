@@ -26,9 +26,8 @@ services:
         value: "True"
     plan: free
 
-  - type: web
+  - type: static
     name: breathe-esg-frontend
-    runtime: static
     rootDir: frontend
     buildCommand: "npm install && npm run build"
     publishPath: dist
